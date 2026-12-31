@@ -1,0 +1,48 @@
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #111;
+}
+
+.logo-section img {
+  display: block;
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.Makeover-text span {
+  font-size: 20px;
+  font-weight: 600;
+  font-family :Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  gap :2px;
+}
+.Makeover-text {
+  position: relative;
+  display: inline-block;
+}
+
+.Makeover-text sup {
+  position: absolute;
+  top: 1px;
+  right: 10px;
+  font-size: 11px;
+  color: #0c0c0c;
+}
+
+@media (max-width: 600px) {
+  .logo-section {
+    gap: 4px;
+  }
+
+  .logo-section img {
+    width: 52px;
+    height: 52px;
+  }
+
+  .Makeover-text span {
+    font-size: 20px;
+  }
+}
