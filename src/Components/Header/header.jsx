@@ -1,16 +1,14 @@
-
-import Logosection from "./LogoSection"
-import "./Header.css";
+import LogoSection from "./LogoSection";
 import SearchSection from "./SearchSection";
+import "./Header.css";
 
 const Header = () => {
   return (
     <header className="header">
-      <Logosection />
+      <LogoSection />
       <SearchSection />
     </header>
-  )
-}
+  );
+};
 
-export default Header
-
+export default Header;
