@@ -1,0 +1,256 @@
+.header {
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) minmax(280px, 448px) minmax(220px, 1fr);
+  align-items: center;
+  gap: 32px;
+  width: 100%;
+  min-height: 72px;
+  padding: 12px max(24px, calc((100% - 1232px) / 2));
+  box-sizing: border-box;
+  background: #f8f9f7;
+  border-bottom: 1px solid #e8ebe8;
+}
+
+.logo-section {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-width: max-content;
+  color: #111827;
+  white-space: nowrap;
+}
+
+.logo-section img {
+  display: block;
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+.Makeover-text {
+  display: flex;
+  align-items: center;
+}
+
+.Makeover-text span {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.Search-section {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 48px;
+  align-items: center;
+  width: 100%;
+  min-width: 0;
+  height: 48px;
+  padding: 0 8px 0 16px;
+  box-sizing: border-box;
+  background: #f0f2ef;
+  border: 1px solid transparent;
+  border-radius: 14px;
+  transition: border-color 150ms ease, background-color 150ms ease;
+}
+
+.Search-section:focus-within {
+  background: #fff;
+  border-color: #064e3b;
+}
+
+.Search-Box {
+  min-width: 0;
+}
+
+.Search-Box input {
+  width: 100%;
+  height: 44px;
+  padding: 0;
+  color: #1f2937;
+  font: inherit;
+  font-size: 14px;
+  background: transparent;
+  border: 0;
+  outline: 0;
+  box-sizing: border-box;
+}
+
+.Search-Box input::placeholder {
+  color: #6b7280;
+  opacity: 1;
+}
+
+.Search-btn {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  color: #064e3b;
+  font-size: 17px;
+  background: transparent;
+  border: 0;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.action-section {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.cart-btn,
+.profile-btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  height: 40px;
+  padding: 0 14px;
+  color: #111827;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  background: #f0f2ef;
+  border: 1px solid transparent;
+  border-radius: 22px;
+  cursor: pointer;
+  transition: background-color 150ms ease, border-color 150ms ease;
+}
+
+.cart-btn:hover,
+.profile-btn:hover {
+  background: #e9ede9;
+  border-color: #dce2dc;
+}
+
+.cart-btn i {
+  color: #064e3b;
+  font-size: 16px;
+}
+
+.cart-label-wrap {
+  position: relative;
+  display: inline-block;
+}
+
+.cart-count {
+  position: absolute;
+  top: -11px;
+  right: -17px;
+  display: grid;
+  place-items: center;
+  width: 16px;
+  height: 16px;
+  color: #fff;
+  font-size: 10px;
+  background: #064e3b;
+  border-radius: 50%;
+}
+
+.profile-btn img {
+  display: block;
+  width: 20px;
+  height: 20px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.profile-name {
+  color: #111827;
+}
+
+.profile-status {
+  width: 8px;
+  height: 8px;
+  background: #a16207;
+  border-radius: 50%;
+}
+
+.cart-btn:focus-visible,
+.profile-btn:focus-visible,
+.Search-btn:focus-visible {
+  outline: 2px solid #064e3b;
+  outline-offset: 2px;
+}
+
+@media (max-width: 800px) {
+  .header {
+    grid-template-columns: minmax(0, 1fr) minmax(240px, 1.2fr) auto;
+    gap: 16px;
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+
+  .action-section {
+    gap: 6px;
+  }
+
+  .cart-btn,
+  .profile-btn {
+    gap: 7px;
+    padding: 0 10px;
+  }
+}
+
+@media (max-width: 620px) {
+  .header {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 12px;
+    padding: 12px 16px;
+  }
+
+  .logo-section {
+    gap: 8px;
+  }
+
+  .logo-section img {
+    width: 32px;
+    height: 32px;
+  }
+
+  .Makeover-text span {
+    font-size: 18px;
+  }
+
+  .Search-section {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    height: 44px;
+  }
+
+  .Search-Box input {
+    height: 40px;
+  }
+
+  .action-section {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .cart-btn,
+  .profile-btn {
+    height: 36px;
+    padding: 0 9px;
+    gap: 6px;
+    font-size: 13px;
+  }
+
+  .profile-btn img {
+    width: 18px;
+    height: 18px;
+  }
+}
+
+@media (max-width: 380px) {
+  .profile-name,
+  .profile-status {
+    display: none;
+  }
+}
