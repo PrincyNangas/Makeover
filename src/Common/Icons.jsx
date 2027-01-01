@@ -41,12 +41,9 @@ import { LuLeaf, LuRecycle } from "react-icons/lu";
 import {
   GiLipstick,
   GiPerfumeBottle,
-  GiNailPolish,
   GiMirrorMirror,
   GiHairStrands,
-  GiEyeMakeup,
   GiSoap,
-  GiCream,
   GiFlowerPot
 } from "react-icons/gi";
 
@@ -70,12 +67,9 @@ const Icons = ({name ,size=24}) => {
   // Beauty Categories (Menu & Category Cards)
   lipstick: GiLipstick,
   perfume: GiPerfumeBottle,
-  nailPolish: GiNailPolish,
   mirror: GiMirrorMirror,
   hairCare: GiHairStrands,
   hairDryer: PiHairDryer,
-  eyeMakeup: GiEyeMakeup,
-  skincareCream: GiCream,
   cleanserSoap: GiSoap,
   botanicals: GiFlowerPot,
 
@@ -114,7 +108,7 @@ const Icons = ({name ,size=24}) => {
 };
   const IconSelection = Iconlist[name] ;
 
-  if (!IconComponent) {
+  if (!IconSelection) {
     return null;
   }
 
