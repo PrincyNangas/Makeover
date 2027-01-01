@@ -1,6 +1,6 @@
 import React from 'react'
 
-const HeaderActions = () => {
+const Category = () => {
   return (
     <div>
       
@@ -8,4 +8,4 @@ const HeaderActions = () => {
   )
 }
 
-export default HeaderActions
+export default Category
